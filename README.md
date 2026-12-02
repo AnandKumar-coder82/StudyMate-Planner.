@@ -2,7 +2,7 @@
 
 A simple and clean web app for students to manage daily tasks, track progress, watch video lessons and read quick notes.
 
-**Live Demo:** https://anandkumar-coder82.github.io/StudyMate-Planner/
+**Live Demo:** https://anandkumar-coder82.github.io/StudyMate-Planner./
 
 ## ✨ Features
 
