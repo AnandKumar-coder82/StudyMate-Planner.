@@ -11,7 +11,7 @@ A simple and clean web app for students to manage daily tasks, track progress, w
 - 📊 Live Task Counter - Total, Completed, Pending
 - 🎬 Video Lessons Section
 - 📚 Quick Notes Section
-- 🎯 Weekly Goal Tracker
+- 🎯 Weekly Goal Trackerr
 - 💾 Data Saved in Browser (Local Storage)
 - 📱 Fully Responsive - Mobile + Desktop
 
