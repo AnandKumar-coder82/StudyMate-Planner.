@@ -1,0 +1,129 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>StudyMate - Study Planner</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+  <div class="container">
+    <!-- Sidebar - Design by Ananmaya Pathak -->
+    <aside class="sidebar">
+      <div class="logo"><i class="fa-solid fa-graduation-cap"></i> Study<span>Mate</span></div>
+      <nav>
+        <a href="#" class="active"><i class="fa-solid fa-house"></i> Dashboard</a>
+        <a href="#"><i class="fa-solid fa-list-check"></i> My Tasks</a>
+        <a href="#"><i class="fa-solid fa-book-open"></i> Subjects</a>
+        <a href="#"><i class="fa-solid fa-calendar"></i> Calendar</a>
+        <a href="#"><i class="fa-solid fa-chart-line"></i> Progress</a>
+        <a href="#"><i class="fa-solid fa-gear"></i> Settings</a>
+      </nav>
+      <div class="team-mini">
+        <p>👥 Team Members</p>
+        <div><span>A</span>Ananmaya Pathak - HTML & CSS</HTMl> - </div>
+        <div><span>A</span> Anand Kumar - JS & Logic</div>
+      </div>
+      <div class="user-box">
+        <img src="https://i.pravatar.cc/100?img=12" alt="user">
+        <div><b>Anand & Ananmaya</b><p>Team - CSE 326</p></div>
+      </div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <input type="text" placeholder="Search tasks, subjects...">
+        <button class="bell"><i class="fa-regular fa-bell"></i></button>
+      </header>
+
+      <section class="welcome">
+        <div>
+          <h2>Welcome back, Anand & Ananmaya! 👋</h2>
+          <p>You have 3 tasks pending today. Keep up the great work team!</p>
+        </div>
+        <button>+ New Task</button>
+      </section>
+
+      <section class="stats">
+        <div class="stat-card"><h3 id="totalTasks">0</h3><p>Total Tasks</p></div>
+        <div class="stat-card"><h3 id="completedTasks">0</h3><p>Completed</p></div>
+        <div class="stat-card"><h3 id="pendingTasks">0</h3><p>Pending</p></div>
+        <div class="stat-card"><h3>85%</h3><p>Success Rate</p></div>
+      </section>
+
+      <section class="grid">
+        <div class="card">
+          <h3>📝 Today's Tasks</h3>
+          <form id="taskForm">
+            <input type="text" id="taskInput" placeholder="Add new task... e.g. Revise Maths Chapter 5" required>
+            <select id="memberSelect">
+              <option value="Anand">Anand Kumar</option>
+              <option value="Ananmaya">Ananmaya Pathak</option>
+              <option value="Both">Both</option>
+            </select>
+            <button type="submit">+ Add Task</button>
+          </form>
+          <ul id="taskList"></ul>
+        </div>
+
+        <div class="card">
+          <h3>🎬 Video Lessons</h3>
+          <div class="video"><span>▶</span><div><b>Maths - Algebra Basics</b><p>12:45 • Prof. Sharma</p></div></div>
+          <div class="video"><span>▶</span><div><b>Science - Light & Reflection</b><p>15:20 • Prof. Verma</p></div></div>
+          <div class="video"><span>▶</span><div><b>English - Grammar</b><p>10:10 • Prof. Singh</p></div></div>
+        </div>
+      </section>
+
+      <section class="grid">
+        <div class="card">
+          <h3>📚 Quick Notes</h3>
+          <p class="note">Maths: (a+b)² = a² + 2ab + b²</p>
+          <p class="note">Science: Light travels in straight line.</p>
+          <p class="note">History: 1857 - First War of Independence.</p>
+        </div>
+        <div class="card goal-card">
+          <h3>🎯 Weekly Goal</h3>
+          <p>Complete 20 tasks this week</p>
+          <div class="progress"><div class="fill"></div></div>
+          <p>12 / 20 tasks done</p>
+        </div>
+      </section>
+
+      <!-- Our Team Section -->
+      <section class="card team-section">
+        <h3>👥 Our Team - Work Division</h3>
+        <div class="team-grid">
+          <div class="member">
+            <div class="avatar">AP</div>
+            <h4>Ananmaya Pathak</h4>
+            <p class="role">HTML & CSS Developer</p>
+            <ul>
+              <li>✅ Full HTML Structure</li>
+              <li>✅ Complete CSS Styling & Design</li>
+              <li>✅ Layout, Sidebar, Dashboard UI</li>
+            </ul>
+            <span>HTML • CSS • UI Design</span>
+          </div>
+          <div class="member">
+            <div class="avatar">AK</div>
+            <h4>Anand Kumar</h4>
+            <p class="role">JavaScript & Logic Developer</p>
+            <ul>
+              <li>✅ JavaScript Functionality</li>
+              <li>✅ Add / Delete / Complete Task Logic</li>
+              <li>✅ LocalStorage, Testing & Debugging</li>
+            </ul>
+            <span>JavaScript • Logic • Testing</span>
+          </div>
+        </div>
+        <p class="team-desc">This project is collaboratively built by <b>Ananmaya Pathak (HTML & CSS)</b> & <b>Anand Kumar (JavaScript & Logic)</b>.</p>
+      </section>
+
+      <footer>StudyMate © 2026 - HTML & CSS by Ananmaya Pathak| JavaScript by Anand Kumar</footer>
+    </main>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
